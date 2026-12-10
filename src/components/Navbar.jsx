@@ -10,6 +10,7 @@ const menu = [
   { href: "/keahlian", label: "Keahlian" },
   { href: "/proyek", label: "Proyek" },
   { href: "/kontak", label: "Kontak" },
+  { href: "/buku-tamu", label: "Buku Tamu" },
 ];
 
 export default function Navbar() {
